@@ -14,8 +14,8 @@ passe donc par FrankenPHP en mode PHP CLI classique.
 ## Utilisation
 
 ```bash
-mise plugin install php https://github.com/florentdestremau/mise-plugin-frankenphp
-mise use php@1.9.0
+mise plugin install frankenphp https://github.com/florentdestremau/mise-plugin-frankenphp
+mise use frankenphp@1.9.0
 php -v   # → PHP fourni par FrankenPHP
 ```
 
@@ -23,10 +23,10 @@ Ou déclaratif dans `mise.toml` :
 
 ```toml
 [tools]
-php = "1.9.0"
+frankenphp = "1.9.0"
 
 [plugins]
-php = "https://github.com/florentdestremau/mise-plugin-frankenphp"
+frankenphp = "https://github.com/florentdestremau/mise-plugin-frankenphp"
 ```
 
 ## Plateformes supportées
